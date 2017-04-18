@@ -12,6 +12,7 @@
 
 """
 
+import utils.session
 import logging, sys
 from pathlib import Path
 from controller import Controller
